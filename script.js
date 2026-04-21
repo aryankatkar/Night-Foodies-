@@ -438,6 +438,8 @@ if (isCheckoutPage) {
       payNowBtn.textContent = "Please wait...";
 
       setTimeout(() => {
+        // Show success popup
+        alert("Your order has been placed!");
         checkoutMessage.textContent = "Order Placed Successfully! Redirecting...";
         localStorage.removeItem(CART_STORAGE_KEY);
         setTimeout(() => {
